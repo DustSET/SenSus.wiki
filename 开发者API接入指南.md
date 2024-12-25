@@ -12,14 +12,14 @@
 本部分以HASC家庭控制中心插件为例
 
 `` # plugins/p_HASC/__init__.py
-`` # __version__ = "1.0.0"
-`` # __name__ = "家庭控制中心"
+# __version__ = "1.0.0"
+# __name__ = "家庭控制中心"
 
-`` import logging
+import logging
 
-`` logger = logging.getLogger(__name__)
+logger = logging.getLogger(__name__)
 
-`` __version__ = "1.0.0"
-`` __author__ = "SakuraGu"
+__version__ = "1.0.0"
+__author__ = "SakuraGu"
 
-`` logger.info("[ HASC ] Home Assistant Stats Center 家庭控制中心正在初始化...")
+logger.info("[ HASC ] Home Assistant Stats Center 家庭控制中心正在初始化...") ```
