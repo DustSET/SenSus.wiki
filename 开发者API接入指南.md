@@ -1,6 +1,4 @@
-# 该wiki为开发者阅读指南
-
-# 日志调用体系如下
+# 调用日志
 <li>import logging //引用logging库</li>
 <li>logger = logging.getLogger(name) //定义logging</li>
 
