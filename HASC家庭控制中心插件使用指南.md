@@ -22,7 +22,7 @@ fresh_time = "10"
 ```
 
 其中，ha_url为你连接Home Assistant在线服务的url，api_token可按以下步骤获取
-![image](https://github.com/user-attachments/assets/638391b1-98b1-48c1-a637-618e25f71151)
+![image](https://github.com/user-attachments/assets/746467d8-6e06-4884-901b-2b0e1043038f)
 第一步 点击左下角自己的头像/名称
 第二步 点击导航栏中的 安全 选项
 第三步 向下滑，找到创建令牌，点击获取后即可获得，需要注意的是该令牌只会显示一次
